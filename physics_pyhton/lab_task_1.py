@@ -46,7 +46,7 @@ as_int=int(user_input)
 as_float=float(user_input)
 as_str=str(user_input)
 
-
+# print(type(as_int))
 print("The integer value is : ", as_int , " and its datatype is : ", type(as_int))
 print("The float value is : ", as_float , " and its datatype is : ", type(as_float))
 print("The string value is : ", as_str , " and its datatype is : ", type(as_str))
@@ -122,3 +122,10 @@ integer_part=int(decimal_no)
 fractional_part=decimal_no-integer_part #here we are subtracting the integer part from the decimal number to get the fractional part
 print(f"The integer part is : {integer_part} and the fractional part is : {fractional_part}")
 
+
+
+# 2nd same code for practice
+decimal_no=float(input("enter your numnber :"  ))
+int_part=int(decimal_no)
+frac_part=decimal_no-int_part
+print("this is int part" , int_part , "the frac part is " , frac_part)
