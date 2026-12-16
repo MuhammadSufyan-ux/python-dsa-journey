@@ -85,6 +85,11 @@ Python → DSA → Mathematics → Machine Learning → Deep Learning → AI Res
 | Day 10 |OOP: Object and Class  | ✅|
 | Day 11 |Type of Attributes: Instance and class attributes  | ✅|
 | Day 12 |Revise all recent topics and do projects on it  | ✅|
+| Day 13 |Learn the basic all concept of static , dynamic methods etc for OOP| ✅|
+| Day 14 |Learn the OOP| ✅|
+| Day 15 |Learn the File and Exception handling | ✅|
+| Day 16 |Learn the basic for DSA advanced topics | ✅|
+
 
 
 ## 💻 Tools
